@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab 4</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css" rel="stylesheet" />
+
+</head>
+
+<body class="bg-gray-100 min-h-screen py-10">
+
+<div class="max-w-4xl mx-auto space-y-8">
+
+    <!-- Exercise 1 -->
+    <div class="card bg-base-100 shadow-lg p-6">
+        <h2 class="text-xl font-bold mb-4">Exercise 1: Leap Year</h2>
+        <p id="leap" class="mb-3 text-gray-600"></p>
+        <button onclick="leap_year()" class="btn btn-primary">
+            Check Leap Year
+        </button>
+    </div>
+
+    <!-- Exercise 2 -->
+    <div class="card bg-base-100 shadow-lg p-6">
+        <h2 class="text-xl font-bold mb-4">Exercise 2: Color</h2>
+        <p id="MyColor" class="text-gray-600"></p>
+    </div>
+
+    <!-- Exercise 3 -->
+    <div class="card bg-base-100 shadow-lg p-6">
+        <h2 class="text-xl font-bold mb-4">Exercise 3: Greeting</h2>
+
+        <p id="date" class="text-gray-500 mb-2"></p>
+
+        <div id="greeting-time" 
+             class="text-lg font-medium text-green-600 mb-4">
+            Click the button
+        </div>
+
+        <button onclick="check_greeting()" 
+            class="btn btn-primary">
+            Check Greeting
+        </button>
+    </div>
+
+    <!-- Exercise 4 -->
+    <div class="card bg-base-100 shadow-lg p-6">
+        <h2 class="text-xl font-bold mb-4 text-center">Exercise 4: Caesar Cipher</h2>
+
+        <label class="label">Enter Text</label>
+        <input id="textInput" type="text" 
+            class="input input-bordered w-full mb-3" 
+            placeholder="Enter your message">
+
+        <label class="label">Select Shift</label>
+        <select id="shiftInput" class="select select-bordered w-full mb-4">
+            <script>
+                for(let i=1;i<=25;i++){
+                    document.write(`<option value="${i}">${i}</option>`)
+                }
+            </script>
+        </select>
+
+        <div class="flex gap-3 mb-4">
+            <button onclick="encrypt()" 
+                class="btn btn-primary w-1/2">
+                Encrypt
+            </button>
+
+            <button onclick="decrypt()" 
+                class="btn btn-secondary w-1/2">
+                Decrypt
+            </button>
+        </div>
+
+        <div class="bg-gray-100 p-3 rounded-lg">
+            <p id="result" class="font-medium"></p>
+        </div>
+    </div>
+
+</div>
+
+<script src="Ex1_Ex2.js" defer></script>
+
+</body>
+</html>
